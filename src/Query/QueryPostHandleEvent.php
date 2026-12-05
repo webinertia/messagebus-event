@@ -23,7 +23,9 @@ final class QueryPostHandleEvent extends Event
     public function __construct(
         private readonly QueryResultInterface $result,
     ) {
-        parent::__construct(target: $result);
+        parent::__construct(
+            target: $result,
+        );
     }
 
     public function getQuery(): QueryInterface

@@ -22,7 +22,9 @@ final class QueryPreHandleEvent extends Event
     public function __construct(
         private readonly QueryInterface $query,
     ) {
-        parent::__construct(target: $query);
+        parent::__construct(
+            target: $query,
+        );
     }
 
     public function getQuery(): QueryInterface

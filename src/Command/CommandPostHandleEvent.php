@@ -23,7 +23,9 @@ final class CommandPostHandleEvent extends Event
     public function __construct(
         private readonly CommandResultInterface $result,
     ) {
-        parent::__construct(target: $result);
+        parent::__construct(
+            target: $result,
+        );
     }
 
     public function getCommand(): CommandInterface

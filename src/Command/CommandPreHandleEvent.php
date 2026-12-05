@@ -22,7 +22,9 @@ final class CommandPreHandleEvent extends Event
     public function __construct(
         private readonly CommandInterface $command,
     ) {
-        parent::__construct(target: $command);
+        parent::__construct(
+            target: $command,
+        );
     }
 
     public function getCommand(): CommandInterface
